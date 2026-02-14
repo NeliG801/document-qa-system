@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.egg-info/
+dist/
+build/
+chroma_demo_db/
+rag_vector_db/
+my_rag_homework_db/
